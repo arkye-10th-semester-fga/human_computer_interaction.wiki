@@ -219,6 +219,27 @@
 
 # Princípios e Diretrizes para o _Design_ de IHC
 
+* Correspondência com as expectativas dos usuários
+* Simplicidade nas estruturas das tarefas
+* Equilíbrio entre controle e liberdade do usuário
+* Consistência e padronização
+* Promovendo a eficiência do usuário
+* Antecipação
+* Visibilidade e reconhecimento
+* Conteúdo relevante e expressão adequada
+* Projeto para erros
+
+## Guias de Estilo
+
+* Layout
+* Tipografia e uso
+* Simbolismo
+* Cores
+* Visualização de informação
+* _Design_ de telas e elementos de _interface_
+
+--------
+
 # Planejamento da Avaliação de IHC
 
 * DECIDE
@@ -228,6 +249,8 @@
 	* Identificar e administrar as questões práticas da avaliação
 	* Decidir como lidar com as questões éticas
 	* Avaliar (Evaluate), interpretar e apresentar os dados
+
+--------
 
 # Questionários de Usabilidade
 
@@ -249,7 +272,7 @@
 1. Capacitar o usuário
 1. Coisas diferentes devem agir diferente
 
-# Heurísticas
+## Heurísticas
 
 1. Visibilidade do _status_ do sistema
 1. Compatibilidade entre o sistema e o mundo real
